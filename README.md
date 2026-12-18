@@ -11,6 +11,18 @@ npm run dev
 
 Open http://127.0.0.1:5173. Without environment variables, the clearly labeled local demo uses sample people and localStorage. Choose either role at login. AI does not fabricate a response in demo mode: its configuration requirement is explained when invoked. Browser-local demo role selection is not authentication.
 
+### Demo credentials
+
+Use these accounts on the connected Supabase deployment:
+
+```text
+Manager:  manager@crystal.example
+Employee: employee1@crystal.example
+Password: WAtZrlJZASV31Bh9jrrCvOCe
+```
+
+The same password works for seeded employee accounts `employee1@crystal.example` through `employee20@crystal.example`. These are evaluation accounts containing sample assignment data.
+
 ## Connect Supabase
 
 1. Create a Supabase project. Run `supabase/migrations/001_initial.sql` in its SQL editor.
