@@ -1,0 +1,2 @@
+[functions.feedback-coach]
+verify_jwt = false
